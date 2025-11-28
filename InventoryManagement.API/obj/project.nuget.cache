@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ttXzvWmdZ/8=",
+  "success": true,
+  "projectFilePath": "/home/max/Projects/dotnet/InventoryManagement/InventoryManagement.API/InventoryManagement.API.csproj",
+  "expectedPackageFiles": [
+    "/home/max/.nuget/packages/microsoft.aspnetcore.openapi/9.0.11/microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "/home/max/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
