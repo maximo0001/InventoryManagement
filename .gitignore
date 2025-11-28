@@ -1,0 +1,55 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio / Build artifacts
+*.user
+*.suo
+*.cache
+*.pdb
+*.mdb
+*.opendb
+*.dbmdl
+
+# VS Code
+.vscode/
+.history/
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+.project.json
+
+# Logs
+*.log
+
+# ASP.NET specific
+appsettings.Development.json
+appsettings.Local.json
+
+# Coverage & test artifacts
+TestResults/
+*.coverage
+*.coveragexml
+.coverage/
+coverage/
+coverage.json
+lcov.info
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Environment variables
+*.env
+
+# Publish directory
+publish/
+
