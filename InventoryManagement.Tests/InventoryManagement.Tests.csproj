@@ -18,4 +18,8 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\InventoryManagement.API\InventoryManagement.API.csproj" />
+  </ItemGroup>
+
 </Project>
