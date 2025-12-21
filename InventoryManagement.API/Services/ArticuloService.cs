@@ -92,7 +92,7 @@ namespace InventoryManagement.API.Services
         {
             var articulo = await _repo.GetById(id);
             if (articulo is null) 
-                throw new KeyNotFoundException("Articulo no encontrado"): 
+                throw new KeyNotFoundException("Articulo no encontrado");
 
             articulo.RestarStock(cantidad);
 
