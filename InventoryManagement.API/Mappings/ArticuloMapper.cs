@@ -1,4 +1,6 @@
-﻿namespace InventoryManagement.API;
+﻿using InventoryManagement.API.DTOs;
+
+namespace InventoryManagement.API;
 
 public class ArticuloMapper
 {
